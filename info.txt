@@ -1,2 +1,37 @@
 https://tanstack.com/router/latest
 
+
+State Uplifting : Es la manera de pasar un estado/variable de un componente hijo a un componente padre.
+
+
+Implementacion paso a paso : 
+
+1) Identificiar cual es el componente padre y cual es el componente hijo.
+2) En el componente padre tendria que haber una funcion.
+3) Hay que pasar la funcion del paso 2 como prop al componente hijo.
+4) Recibo la funcion en el componente hijo como un prop.
+5) Mando a llamar la funcion del paso 2 desde el componente hijo dentro de un evento*.
+6) ????
+
+
+----------------------------------------------------------
+
+
+Context API : Es una manera de pasar un estado/variable de un componente padre a un componente hijo sin tener que pasarle props.
+
+
+Implementacion paso a paso : 
+
+1) Crear el contexto con la funcion createContext.
+2) Separar el Provider del contexto
+3) Crear un componente nuevo, envoltorio del paso 1/2.
+4) Configurar el prop "value" del provider del paso 2 (esto seria darle un valor al contexto).
+5) Envolver la App en el componente envoltorio del paso 3.
+
+
+
+Consumir el contexto paso a paso: 
+
+1) importo el contexto
+2) importo el hook llamado useContext
+3) mando a llamar al hook con el contexto como parametro
