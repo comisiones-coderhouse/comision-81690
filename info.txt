@@ -1,5 +1,5 @@
 https://tanstack.com/router/latest
-
+https://jsdoc.app/
 
 State Uplifting : Es la manera de pasar un estado/variable de un componente hijo a un componente padre.
 
@@ -35,3 +35,38 @@ Consumir el contexto paso a paso:
 1) importo el contexto
 2) importo el hook llamado useContext
 3) mando a llamar al hook con el contexto como parametro
+
+
+
+-----------------------------------------------------------------
+
+React Compiler
+https://react.dev/learn/react-compiler
+
+Tailwind
+https://tailwindcss.com/
+
+Ant Design
+https://ant.design/
+
+
+
+
+
+Firebase : Plataforma de Google
+
+https://firebase.google.com/
+https://firebase.google.com/docs/reference/js?authuser=1
+
+
+
+Base de datos Relacionales (Sql,Oracle,MariaDB,MySQL,etc) - No Relacionales (MongoDB, Cassandra, Redis, etc) 
+
+CRUD (Create-Read-Update-Delete) - ABM (Alta-Baja-Moficacion)
+
+
+Relacionales            vs          No Relacionales
+Dase de datos                       Dase de datos
+Tablas                              Colecciones
+Filas/Registros                     Documentos (Ej : {})
+Columnas                            Propiedades del documento

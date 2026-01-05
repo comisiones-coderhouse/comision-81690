@@ -7,10 +7,12 @@ import CartProvider from './providers/CartProvider.jsx'
 
 
 createRoot(document.getElementById('root')).render(
-  <BrowserRouter>
-    <CartProvider>
-      <App />
-    </CartProvider>
-  </BrowserRouter>
+  <StrictMode>
+    <BrowserRouter>
+      <CartProvider>
+        <App />
+      </CartProvider>
+    </BrowserRouter>
+  </StrictMode>
   ,
 )
