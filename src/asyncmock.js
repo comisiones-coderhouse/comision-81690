@@ -1,4 +1,4 @@
-import { collection, getDocs } from "firebase/firestore"
+import { collection, getDocs , query , where  } from "firebase/firestore"
 import { db } from "./firebaseConfig"
 
 const misProductos = [
@@ -17,6 +17,33 @@ export const getProductos = () => {
     const productosCollection = collection(db, "productos")
 
     return getDocs(productosCollection)
+        .then((respuesta) => {
+            const productosConFormato = []
+
+            respuesta.docs.forEach(doc => {
+                productosConFormato.push(doc.data())
+            })
+
+            return productosConFormato
+        })
+        .catch((error) => {
+            console.log(error)
+        })
+}
+
+export const getProductosByCategory = (categoria) => {
+
+    const productosCollection = collection(db, "productos")
+
+    //const filtro = query(productosCollection,where("precio",">",100))
+    const filtro = query(
+        productosCollection,
+        where("categoria","==",categoria),
+        where("precio",">",600)
+    )
+
+    //return getDocs(productosCollection)
+    return getDocs(filtro)
         .then((respuesta) => {
             const productosConFormato = []
 
